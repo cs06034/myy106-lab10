@@ -1,0 +1,82 @@
+/* General styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333333;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+header {
+    background-color: #ffffff;
+    padding: 25px;
+}
+
+/* Personal information */
+.profile-container {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+#profile-photo {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    border: 3px solid #2c3e50;
+}
+
+#myAddress {
+
+}
+
+#myAddress h2 {
+
+}
+
+/* Navigation */
+.main-navigation {
+
+}
+
+.main-navigation a {
+
+}
+
+.main-navigation a:hover {
+
+}
+
+/* Main content */
+main {
+
+}
+
+/* Sections */
+section {
+
+}
+
+/* Section headings */
+.highlighted {
+
+}
+
+/* Lists */
+ul {
+
+}
+
+/* Tables */
+table, td, th {
+    border: 1px solid #a0a0a0;
+    border-collapse: collapse;
+    margin-left: 40px;
+    padding: 8px;
+}
+
+/* Footer */
+footer {
+
+}
