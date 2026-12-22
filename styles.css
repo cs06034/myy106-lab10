@@ -74,7 +74,7 @@ padding-bottom: 4px;
 }
 
 /* Lists */
-ul {line-heights: 1.6;
+ul {line-height: 1.6;
 
 }
 
@@ -87,9 +87,9 @@ table, td, th {
 }
 
 /* Footer */
-footer {backround-color: #1f3a52;
+footer {background-color: #1f3a52;
 color: #ffffff;
-text-align: centre;
+text-align: center;
 padding: 16px;
-margin-top: 32px;
+margin-top: 30px;
 }
