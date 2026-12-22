@@ -36,13 +36,16 @@ marigin-bottom: 10px;
 }
 
 /* Navigation */
-.main-navigation {text-aligin: center;
-font-size: 16px;
-padding : 12px 0;
+.main-navigation {display: flex;
+flex-wrap: wrap;
+justify-content: center;
+gap: 16px;
+text-align: center;
 }
 
 .main-navigation a {color: #1f3a52;
 text-decoration: none;
+white-space: nowrap;
 margin: 0 12px;
 font-weight: 600;
 }
