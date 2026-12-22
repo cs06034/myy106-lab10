@@ -1,7 +1,7 @@
 /* General styling */
 body {
     font-family: Arial, sans-serif;
-    background-color: #f4f6f9;
+    backround-color: #f4f6f9;
     color: #333333;
     margin: 0;
     padding: 0;
@@ -9,7 +9,7 @@ body {
 
 /* Header */
 header {
-    background-color: #ffffff;
+    backround-color: #ffffff;
     padding: 25px;
 }
 
@@ -32,7 +32,7 @@ header {
 }
 
 #myAddress h2 {color: #1f3a52;
-marigin-bottom: 10px;
+margin-bottom: 10px;
 }
 
 /* Navigation */
